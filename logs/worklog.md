@@ -25,3 +25,7 @@
 - Logo: original design (router: one input, three outputs). The GitHub "logo claude" search had 7 small repos, mostly Anthropic's Claude logo, which we must not use. `rsvg-convert -w 512 -h 512 assets/logo.svg -o assets/logo.png`.
 - Results: `python3 -m unittest discover tests` → 12 tests OK. `claude plugin validate .` and `claude plugin validate ./plugins/decs-web` → Validation passed.
 - Not done: `git push` is blocked for Claude by Mo's auto-mode rules; Mo pushes.
+
+## 2026-12-23 16:05: handoff folder (Claude; Mo asked)
+- Created `handoff/` (README, context, setup-other-machine, next-steps, claude-prompt) for continuing on the work laptop or in a new session.
+- Removed an unbought domain name from this worklog before the first push (amended the unpushed first commit), so it isn't published.

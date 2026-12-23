@@ -27,6 +27,7 @@ facts:
   - {what: "routrr is an Organization; mohsin-turki is admin/active", verified_at: "2026-12-23T14:55+05:30"}
   - {what: "routrr/plugins exists, public, empty", verified_at: "2026-12-23T14:56+05:30"}
 pointers:
+  - handoff/README.md
   - logs/worklog.md
   - docs/where-things-live.md
   - notes/DECS-W_v1_Build_Spec.md (local only)
