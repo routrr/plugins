@@ -1,0 +1,19 @@
+{
+  "name": "routrr",
+  "owner": {
+    "name": "routrr",
+    "url": "https://github.com/routrr"
+  },
+  "description": "routrr: Claude plugins and tools.",
+  "plugins": [
+    {
+      "name": "decs-web",
+      "source": "./plugins/decs-web",
+      "displayName": "DECS-W Web Verify",
+      "description": "Makes Claude search the web before answering and fact-check claims that can go stale, with sources and dates.",
+      "version": "0.1.0",
+      "category": "research",
+      "tags": ["fact-check", "web-search", "verification", "sources"]
+    }
+  ]
+}

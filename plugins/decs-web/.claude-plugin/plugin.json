@@ -1,0 +1,15 @@
+{
+  "name": "decs-web",
+  "displayName": "DECS-W Web Verify",
+  "version": "0.1.0",
+  "description": "Makes Claude search the web before answering and fact-check claims that can go stale, with sources and dates.",
+  "author": {
+    "name": "routrr",
+    "url": "https://github.com/routrr"
+  },
+  "homepage": "https://github.com/routrr/plugins",
+  "repository": "https://github.com/routrr/plugins",
+  "license": "MIT",
+  "keywords": ["fact-check", "web-search", "verification", "sources", "freshness"],
+  "icon": "./logo.png"
+}

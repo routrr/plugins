@@ -1,0 +1,7 @@
+# Private source notes (design history, chat transcript): never in the public repo
+notes/
+
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
