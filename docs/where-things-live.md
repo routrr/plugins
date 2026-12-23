@@ -10,7 +10,7 @@
 | Build spec, design history, chat transcript | `notes/` (gitignored: local only, never pushed) |
 | Marketplace manifest | `.claude-plugin/marketplace.json` (name `routrr`) |
 | decs-web plugin | `plugins/decs-web/` (hooks, scripts, skills, logo.png) |
-| Logo | `assets/logo.svg`, `assets/logo.png` |
+| Logo | `assets/logo.svg`, `assets/logo.png` (rounded, for READMEs and the plugin icon); `assets/avatar.svg`, `assets/avatar.png` (1024 px full-bleed, for the GitHub org profile picture) |
 | Tests | `tests/test_hooks.py` |
 | decs-web doc | `docs/decs-web.md` |
 | Worklog | `logs/worklog.md` |

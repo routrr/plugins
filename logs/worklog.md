@@ -29,3 +29,8 @@
 ## 2026-12-23 16:05: handoff folder (Claude; Mo asked)
 - Created `handoff/` (README, context, setup-other-machine, next-steps, claude-prompt) for continuing on the work laptop or in a new session.
 - Removed an unbought domain name from this worklog before the first push (amended the unpushed first commit), so it isn't published.
+
+## 2026-12-23 16:20: org avatar (Claude; Mo asked for an org profile picture)
+- Re-ran the GitHub search "logo claude" (sorted by stars): 7 repos, top has 1 star; mostly Anthropic's Claude logo (trademark, can't use), unlicensed test repos, another brand's kit, and one paid fal.ai logo generator. None usable, so the original routrr logo is the org picture.
+- `assets/avatar.svg` (logo without rounded corners; GitHub rounds avatars) → `rsvg-convert -w 1024 -h 1024 assets/avatar.svg -o assets/avatar.png`.
+- Upload is manual: GitHub has no API for org profile pictures. routrr org → Settings → Profile → Profile picture → Upload.
